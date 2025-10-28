@@ -1,1 +1,1 @@
-# Instagram-Clone
+# Hospital Management System
